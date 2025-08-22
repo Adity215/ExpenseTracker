@@ -10,4 +10,4 @@ Currently under development.
 - Responsive UI
 
 ## Status
-🔨 Work in progress – not all features are complete yet.
+Work in progress, not all features are complete yet.
